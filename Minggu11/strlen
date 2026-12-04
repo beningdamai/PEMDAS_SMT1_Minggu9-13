@@ -1,0 +1,7 @@
+<?php
+strlen(string $teks): int
+ 
+echo strlen("Pemrograman");  // 11
+echo strlen("");             // 0
+echo strlen("a b");          // 3 (spasi dihitung)
+echo strlen("Café");         // 5 (byte)
